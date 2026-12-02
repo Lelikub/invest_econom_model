@@ -117,6 +117,16 @@ class ScenarioAnalysis:
     def __init__(self, optimizer):
         self.optimizer = optimizer
 
+    def shadow_price_examples(self, op, fixed):
+        examples = []
+        for i, (material, increment) in enumerate(zip(op.materials, (100, 10), strict=True)):
+            materials = list(op.materials)
+            materials[i] = replace(material, capacity=material.capacity + increment)
+            updated = self.optimizer.extract_fixed_lp_duals(replace(op, materials=tuple(materials)), fixed.y)
+            examples.append(dict(increment=increment, predicted=fixed.shadow[len(op.machines) + i] * increment,
+                                 actual=updated.objective - fixed.objective))
+        return examples
+
     def edges(self, op, pf, sc, base):
         opt = self.optimizer
         nmp = replace(op, materials=(replace(op.materials[0],capacity=sc.zero_nmp),op.materials[1]))

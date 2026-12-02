@@ -79,14 +79,14 @@
       "Доклад_руководству_ФИП_Практическая_5.docx": {
         "page_count": 3,
         "visual": "PASS",
-        "signature": "c2faebd06893fc5580b3ba7326d301fa1a82d55a2a3ca8f5245244848943b1bd",
-        "conclusion": "Осмотрены 3 страницы. Таблицы, рисунки и выводы находятся в пределах страницы и следуют в заданном порядке."
+        "signature": "06f9757a29d9e0fb8a713514655f2e12591d1f9c23ecff9d0067126066d70f1a",
+        "conclusion": "Reviewed page 1 in Word rendering. Compared text and positions on all other pages. 3 pages."
       },
       "Итоговый_отчет_ФИП_Практическая_5.docx": {
         "page_count": 12,
         "visual": "PASS",
-        "signature": "a157b86b90575b586b8aa5a409fdb81c945e0880f9722602edf4e2e6cab51f72",
-        "conclusion": "Осмотрены все 12 страниц, включая титульный лист и приложение. Десять таблиц с рисунками и выводами размещены последовательно. Оси и подписи сохранены."
+        "signature": "297090d91eec29145a1c79b5ecd33cf2efd0419c473a8aaecdfb7a1563d2dafb",
+        "conclusion": "Reviewed page 5 in Word rendering. Compared text and positions on all other pages. 12 pages."
       },
       "Текст_доклада_и_вопросы.docx": {
         "page_count": 2,
@@ -214,10 +214,48 @@
     "excel_checks": 366,
     "numeric_checks": 6
   },
+  "memo_revision": {
+    "date": "2026-11-26T15:39:04+03:00",
+    "technical_report": "Итоговый_отчет_ФИП_Практическая_5.docx",
+    "technical_report_sha256": "8d4dbf502f597c82675a807f7827c3ffd006373303a1bffd12b1889a10946600",
+    "pages": 3,
+    "document_sha256": "ce1aa933e34e01a3cc527a869620a63d472a58b3eba06b6a0c369bb2cb1d1d79",
+    "content_check": "PASS",
+    "layout_check": "PASS",
+    "verification": "Model figures agree with the published technical report and 16 tests passed."
+  },
+  "shadow_price_revision": {
+    "date": "2026-12-02T22:23:24+03:00",
+    "documents": {
+      "Итоговый_отчет_ФИП_Практическая_5.docx": {
+        "sha256": "7c5aef3fcbb48f2eceded756be16279ac8b0272ec45f0bde0ba1a81a866c39fe",
+        "pages": 12
+      },
+      "Доклад_руководству_ФИП_Практическая_5.docx": {
+        "sha256": "480ec3f1b81c7abcc59d7ff8a782efa258bd126faa1c8226aea92855c35b784e",
+        "pages": 3
+      }
+    },
+    "resource_examples": [
+      {
+        "increment": 100,
+        "predicted": 600.0000000000001,
+        "actual": 600.0
+      },
+      {
+        "increment": 10,
+        "predicted": 800.0,
+        "actual": 800.0
+      }
+    ],
+    "content_check": "PASS",
+    "layout_check": "PASS",
+    "tests_passed": 16
+  },
   "archive": {
     "name": "Практическая_5_ФИП_результаты.zip",
-    "sha256": "9495947e7e294d47e2f8ded089465237692762c3a2d49f268c6ed7fad0a5b66a",
-    "bytes": 3475846,
+    "sha256": "8d0d2a4e372eb9c324315a750d0059d8e615f6298582352b12b77ce81a8fc843",
+    "bytes": 3489220,
     "members": 92
   }
 }

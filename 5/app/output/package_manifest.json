@@ -29,8 +29,8 @@
       "bytes": 4846
     },
     "docs/editor_review.json": {
-      "sha256": "093076ef56423214ec3577aa84b07b77a2063b51495dc930e862acf608b09aed",
-      "bytes": 3085
+      "sha256": "8ad95a3cb3646520427ae1a0950f474d63604507949cd31a27e82951c4f9ef8c",
+      "bytes": 1685
     },
     "docs/formula_registry.md": {
       "sha256": "f1a622cee7b9e9f7654957a1a19ca3536847a8ee66818284081431ac2000c72a",
@@ -145,20 +145,20 @@
       "bytes": 37627
     },
     "output/document_audit.json": {
-      "sha256": "fbb091da50ba609903ff547a427219a2d21b431bf55cee9868f7fc5aeaa6cee0",
+      "sha256": "3711fb6926a81fa9359b2c89e6741f99ddc625aa65abcd13fffd82bc6c8f355d",
       "bytes": 1843
     },
     "output/editor_previews/Доклад_руководству_ФИП_Практическая_5.pdf": {
-      "sha256": "096fce3c9a63779680f19d839e8d5bbdc9d49d6a7ac5c058a7aa719cd6a9b35f",
-      "bytes": 335945
+      "sha256": "3baba715c055844075c501746058c0c5144933b1f62728303869662337d4f05c",
+      "bytes": 344863
     },
     "output/editor_previews/Защита_Инвесткомитет_5_слайдов.pdf": {
       "sha256": "3d3d648a3e805c85f0f12b7b1805626ed9ca30c954bce76835f364e00abc1596",
       "bytes": 230910
     },
     "output/editor_previews/Итоговый_отчет_ФИП_Практическая_5.pdf": {
-      "sha256": "d0d2dd6d417d4dd7a1186aac12e54d8c05b649f0ee6703252199839a1f005651",
-      "bytes": 660187
+      "sha256": "754814534b88b670fa31283d0df2c04009170d8d02ba73fc417ed51dd3dfdd0f",
+      "bytes": 661837
     },
     "output/editor_previews/Текст_доклада_и_вопросы.pdf": {
       "sha256": "a92093584bca1684d3a94d75f178c42175bb6da3b7ed6ae1e1b3d47104f0f7be",
@@ -169,8 +169,8 @@
       "bytes": 32625
     },
     "output/run_manifest.json": {
-      "sha256": "257c82f1b2cbe2dfb3ffd29d077a4756ca51d5e2521ab40e44fa661a4afa66cf",
-      "bytes": 7479
+      "sha256": "46012f4a7e3c8b0debe29b39082b0d0f7eb4e9cbc8ead7c0fb5f0ff2c5ed8cae",
+      "bytes": 8559
     },
     "output/tables/chart_catalog.csv": {
       "sha256": "88b2a9f2fffb2a9a06385a382878507c351ec32eff3d816f53a9a1a001ff198b",
@@ -261,16 +261,16 @@
       "bytes": 9665
     },
     "output/Доклад_руководству_ФИП_Практическая_5.docx": {
-      "sha256": "10e4e1c20412cd7a75ecb1e845f4e6edac9c6fd9dd8778b7e44604130132fed3",
-      "bytes": 161875
+      "sha256": "480ec3f1b81c7abcc59d7ff8a782efa258bd126faa1c8226aea92855c35b784e",
+      "bytes": 162774
     },
     "output/Защита_Инвесткомитет_5_слайдов.pptx": {
       "sha256": "8295b61813f6d05756e1fc6e7d6029e661c60241a9d77da9b5f7468628cd9594",
       "bytes": 161412
     },
     "output/Итоговый_отчет_ФИП_Практическая_5.docx": {
-      "sha256": "8d4dbf502f597c82675a807f7827c3ffd006373303a1bffd12b1889a10946600",
-      "bytes": 349994
+      "sha256": "7c5aef3fcbb48f2eceded756be16279ac8b0272ec45f0bde0ba1a81a866c39fe",
+      "bytes": 350488
     },
     "output/Текст_доклада_и_вопросы.docx": {
       "sha256": "439446c884327af77a23eacf1cadfa16bfe4edabf728436998634b899c286ce1",
@@ -281,8 +281,8 @@
       "bytes": 170
     },
     "run_manifest.json": {
-      "sha256": "257c82f1b2cbe2dfb3ffd29d077a4756ca51d5e2521ab40e44fa661a4afa66cf",
-      "bytes": 7479
+      "sha256": "46012f4a7e3c8b0debe29b39082b0d0f7eb4e9cbc8ead7c0fb5f0ff2c5ed8cae",
+      "bytes": 8559
     },
     "src/calculators/certificates.py": {
       "sha256": "2af3ee29fb34b3fe1c013a7e456de1d569b140ab7fd0daa4a44f0a13bc04bfb4",
@@ -301,8 +301,8 @@
       "bytes": 5175
     },
     "src/controller.py": {
-      "sha256": "70f7da0a60c05fc6c807985460340e415fab821ecf455a794bdbcd6e18585a60",
-      "bytes": 14387
+      "sha256": "daca3ebbc3d741fc4de5fb44a91d3b5ff490b3cd88d97d59ec2b001bc1d42660",
+      "bytes": 14463
     },
     "src/interface.py": {
       "sha256": "07ee0204d8fb029dfe7d830b7b6d510542f3d0d5f48439848175912ca95c5891",
@@ -321,8 +321,8 @@
       "bytes": 12358
     },
     "src/reporting/documents.py": {
-      "sha256": "25d2e7cdb425f6e97ff82c13095cfada5647a8e563a6d2460f4b9636252f7fd5",
-      "bytes": 36194
+      "sha256": "23dcfd120a41ed5345399af0ba3525087913e346f58da037d2542bd4a31aa0fb",
+      "bytes": 41617
     },
     "src/reporting/excel.py": {
       "sha256": "35e229a7baefa527f35dd65d95001f151a0f7ac24f2cf3927855050dc2928701",
@@ -345,12 +345,12 @@
       "bytes": 5017
     },
     "src/services/analysis.py": {
-      "sha256": "1fc1b183d000ee745d76378ee4319d82ff6ee3dbe2db22b69da76bc00a118f04",
-      "bytes": 9814
+      "sha256": "9820b32528e857e99eee2702eeda44c15598b8381ce1091f5b2c2abbe6e51a66",
+      "bytes": 10431
     },
     "src/services/brief.py": {
-      "sha256": "c0e170b4486e51b867ba1037ed3f793d8615d29eee1f8da56d2351c1cc556e20",
-      "bytes": 1900
+      "sha256": "80a84c724f400fb492a2cd57dee93ed8e4c5c228cdf24db113cb5e4cd82ad77e",
+      "bytes": 1965
     },
     "src/services/harness.py": {
       "sha256": "aa3348af763e4bb064592dc1988c2ba6f97137f52d9837ceeb165711598024e3",

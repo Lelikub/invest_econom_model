@@ -194,7 +194,8 @@ class PipelineController:
             h.emit(stage,"PASS" if chart_review else "NOT_VERIFIED","output/tables/chart_catalog.csv",
                    f'{len(chart_catalog)} PNG, ' + ("просмотр подтверждён" if chart_review else "VISUAL_NOT_VERIFIED"))
             stage="9"
-            brief=prepare_brief(op,pf,sc,base,pa,stress,edges,recon,excel_status,tests)
+            brief=prepare_brief(op,pf,sc,base,pa,stress,edges,recon,excel_status,tests,
+                                sa.shadow_price_examples(op,base["fixed"]))
             ReportService(out,template).run(brief)
             SlideDeck(out).run(brief)
             editor=render_office(out,self.logs,self.app/"docs/editor_review.json",editors_enabled)

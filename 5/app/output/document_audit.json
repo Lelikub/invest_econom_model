@@ -3,13 +3,13 @@
     "status": "PASS",
     "tables": 11,
     "images": 10,
-    "sha256": "8d4dbf502f597c82675a807f7827c3ffd006373303a1bffd12b1889a10946600"
+    "sha256": "7c5aef3fcbb48f2eceded756be16279ac8b0272ec45f0bde0ba1a81a866c39fe"
   },
   "Доклад_руководству_ФИП_Практическая_5.docx": {
     "status": "PASS",
     "tables": 3,
     "images": 3,
-    "sha256": "10e4e1c20412cd7a75ecb1e845f4e6edac9c6fd9dd8778b7e44604130132fed3"
+    "sha256": "480ec3f1b81c7abcc59d7ff8a782efa258bd126faa1c8226aea92855c35b784e"
   },
   "Текст_доклада_и_вопросы.docx": {
     "status": "PASS",

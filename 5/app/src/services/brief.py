@@ -1,7 +1,7 @@
 from .analysis import ids
 
 
-def prepare_brief(op,pf,sc,base,pareto,stress,edges,reconciliation,excel,test_count):
+def prepare_brief(op,pf,sc,base,pareto,stress,edges,reconciliation,excel,test_count,shadow_examples):
     lp=base["lp"]; milp=base["milp"]; exact=base["exact"]; greedy=base["greedy"]
     frontier=pareto["frontier"]
     knee=next((r for r in pareto["knee"] if r.get("knee_status")=="KNEE"),None)
@@ -11,6 +11,7 @@ def prepare_brief(op,pf,sc,base,pareto,stress,edges,reconciliation,excel,test_co
     stress_green=stress["green"]
     eligible=[p for p in pareto["feasible"] if p.score>=sc.score_floor]
     return dict(op=op,pf=pf,sc=sc,base=base,pareto=pareto,stress=stress,edges=edges,excel=excel,
+                shadow_examples=shadow_examples,
                 gross=[x/p.yield_rate for x,p in zip(milp.x,op.products)],
                 finance_removed=tuple(sorted(set(exact.ids)-set(stress_finance.ids))),
                 finance_shock_loss=stress_finance.npv*sc.npv_cut/(1-sc.npv_cut) if sc.npv_cut<1 else 0,
