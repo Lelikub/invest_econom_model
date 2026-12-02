@@ -1,0 +1,6 @@
+driver_id,F1_Alloy_Metals,F2_Petrochem_Monomer,F3_EPC_Services,F4_Industrial_Demand,F5_Energy_Tariff
+F1_Alloy_Metals,1.00,0.70,0.65,0.55,0.40
+F2_Petrochem_Monomer,0.70,1.00,-0.35,0.45,0.60
+F3_EPC_Services,0.65,-0.35,1.00,0.50,0.55
+F4_Industrial_Demand,0.55,0.45,0.50,1.00,0.35
+F5_Energy_Tariff,0.40,0.60,0.55,0.35,1.00

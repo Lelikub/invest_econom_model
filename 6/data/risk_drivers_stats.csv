@@ -1,0 +1,6 @@
+driver_id,description,dist_type,base_value,sample_mean,sample_std,p10,p90,min_bound,max_bound,truncate_in_mc
+F1_Alloy_Metals,Index of nickel alloys and specialty steel,lognormal,1.00,1.03,0.22,0.77,1.32,0.50,2.80,false
+F2_Petrochem_Monomer,Index of aromatic hydrocarbons and monomers,lognormal,1.00,1.04,0.25,0.75,1.37,0.45,3.00,false
+F3_EPC_Services,Index of EPC and construction contractor costs,lognormal,1.00,1.08,0.28,0.75,1.45,0.75,3.50,false
+F4_Industrial_Demand,Index of industrial machinery and chemical demand,truncated_normal,1.00,1.00,0.16,0.80,1.20,0.50,1.50,true
+F5_Energy_Tariff,Index of industrial electricity and gas tariff,lognormal,1.00,1.05,0.14,0.88,1.23,0.70,2.20,false

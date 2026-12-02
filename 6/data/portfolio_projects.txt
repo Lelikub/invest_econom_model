@@ -1,0 +1,187 @@
+{
+  "portfolio_meta": {
+    "name": "ChemMech_ImportSubstitution_Portfolio_2026",
+    "currency": "RUB_MLN",
+    "horizon_years": 10,
+    "wacc": 0.14,
+    "tax_rate": 0.25,
+    "n_iterations": 20000,
+    "random_seed": 42,
+    "model_conventions": {
+      "stage_gate_position": "end_of_stage",
+      "price_pass_through_formula": "multiplicative",
+      "commissioning_delay_scales_fixed_opex": false,
+      "commissioning_delay_scales_depreciation": false,
+      "failed_project_depreciates_in_operations": false,
+      "truncate_lognormals_in_mc": false
+    }
+  },
+  "projects": [
+    {
+      "id": "P1",
+      "name": "PEEK_Polymer_Line",
+      "sector": "Specialty_Chemicals",
+      "has_stage_gate": true,
+      "stage1": {
+        "year": 0,
+        "capex_base": 180.0,
+        "pass_probability": 0.75
+      },
+      "stage2": {
+        "year": 1,
+        "capex_base": 620.0,
+        "pass_probability": 0.85,
+        "capex_driver_weights": {
+          "F3_EPC_Services": 0.65,
+          "F1_Alloy_Metals": 0.35
+        }
+      },
+      "commissioning_pert_months": {
+        "min_a": 8.0,
+        "mode_m": 12.0,
+        "max_b": 24.0,
+        "baseline_months": 12.0
+      },
+      "operations": {
+        "start_year": 2,
+        "depreciation_years": 8,
+        "nominal_capacity": 550.0,
+        "base_demand": 450.0,
+        "demand_driver": "F4_Industrial_Demand",
+        "base_price_per_unit": 2.65,
+        "price_pass_through_f2": 0.15,
+        "base_var_cost_per_unit": 1.45,
+        "var_cost_weights": {
+          "F2_Petrochem_Monomer": 0.75,
+          "F5_Energy_Tariff": 0.25
+        },
+        "fixed_opex_base": 160.0,
+        "fixed_opex_energy_share": 0.30,
+        "semi_fixed_threshold_pct": 0.0,
+        "semi_fixed_penalty": 0.0
+      }
+    },
+    {
+      "id": "P2",
+      "name": "Hydrotreating_Catalyst",
+      "sector": "Industrial_Catalysts",
+      "has_stage_gate": false,
+      "stage1": {
+        "year": 0,
+        "capex_base": 540.0,
+        "pass_probability": 1.0,
+        "capex_driver_weights": {
+          "F3_EPC_Services": 0.70,
+          "F1_Alloy_Metals": 0.30
+        }
+      },
+      "stage2": null,
+      "commissioning_pert_months": null,
+      "operations": {
+        "start_year": 1,
+        "depreciation_years": 9,
+        "nominal_capacity": 1200.0,
+        "base_demand": 1150.0,
+        "demand_driver": "F4_Industrial_Demand",
+        "base_price_per_unit": 0.96,
+        "price_pass_through_f2": 0.35,
+        "base_var_cost_per_unit": 0.68,
+        "var_cost_weights": {
+          "F2_Petrochem_Monomer": 0.60,
+          "F1_Alloy_Metals": 0.40
+        },
+        "fixed_opex_base": 140.0,
+        "fixed_opex_energy_share": 0.35,
+        "semi_fixed_threshold_pct": 0.0,
+        "semi_fixed_penalty": 0.0
+      }
+    },
+    {
+      "id": "P3",
+      "name": "Cryo_Compressor_Unit",
+      "sector": "Chemical_Machinery",
+      "has_stage_gate": false,
+      "stage1": {
+        "year": 0,
+        "capex_base": 380.0,
+        "pass_probability": 1.0,
+        "capex_driver_weights": {
+          "F3_EPC_Services": 0.55,
+          "F1_Alloy_Metals": 0.45
+        }
+      },
+      "stage2": {
+        "year": 1,
+        "capex_base": 570.0,
+        "pass_probability": 1.0,
+        "capex_driver_weights": {
+          "F3_EPC_Services": 0.55,
+          "F1_Alloy_Metals": 0.45
+        }
+      },
+      "commissioning_pert_months": null,
+      "operations": {
+        "start_year": 2,
+        "depreciation_years": 8,
+        "nominal_capacity": 24.0,
+        "base_demand": 20.0,
+        "demand_driver": "F4_Industrial_Demand",
+        "base_price_per_unit": 55.0,
+        "price_pass_through_f2": 0.0,
+        "base_var_cost_per_unit": 29.0,
+        "var_cost_weights": {
+          "F1_Alloy_Metals": 0.70,
+          "F5_Energy_Tariff": 0.30
+        },
+        "fixed_opex_base": 190.0,
+        "fixed_opex_energy_share": 0.40,
+        "semi_fixed_threshold_pct": 0.65,
+        "semi_fixed_penalty": 65.0
+      }
+    },
+    {
+      "id": "P4",
+      "name": "Membrane_Gas_Skids",
+      "sector": "Hybrid_Chem_Machinery",
+      "has_stage_gate": true,
+      "stage1": {
+        "year": 0,
+        "capex_base": 140.0,
+        "pass_probability": 0.68
+      },
+      "stage2": {
+        "year": 1,
+        "capex_base": 410.0,
+        "pass_probability": 0.80,
+        "capex_driver_weights": {
+          "F3_EPC_Services": 0.60,
+          "F1_Alloy_Metals": 0.40
+        }
+      },
+      "commissioning_pert_months": {
+        "min_a": 6.0,
+        "mode_m": 9.0,
+        "max_b": 18.0,
+        "baseline_months": 9.0
+      },
+      "operations": {
+        "start_year": 2,
+        "depreciation_years": 8,
+        "nominal_capacity": 24.0,
+        "base_demand": 18.0,
+        "demand_driver": "F4_Industrial_Demand",
+        "base_price_per_unit": 44.0,
+        "price_pass_through_f2": 0.10,
+        "base_var_cost_per_unit": 23.0,
+        "var_cost_weights": {
+          "F2_Petrochem_Monomer": 0.50,
+          "F1_Alloy_Metals": 0.50
+        },
+        "fixed_opex_base": 115.0,
+        "fixed_opex_energy_share": 0.25,
+        "semi_fixed_threshold_pct": 0.0,
+        "semi_fixed_penalty": 0.0
+      }
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "spv_debt_structure": {
+    "debt_share_of_total_base_capex": 0.60,
+    "interest_rate": 0.125,
+    "cost_of_equity": 0.209375,
+    "grace_period_years": 2,
+    "repayment_years": 7,
+    "interest_calculation_basis": "beginning_of_period",
+    "draw_financing_only_on_active_stages": true,
+    "covenant_dscr_lockup": 1.15,
+    "default_dscr_threshold": 1.00,
+    "initial_cash_equity_buffer": 120.0,
+    "dividend_policy": {
+      "allow_dividends_during_grace": false,
+      "minimum_cash_balance": 0.0,
+      "terminal_cash_sweep_year": 9
+    }
+  },
+  "capex_reserve_instruments": {
+    "target_coverage_quantile": 0.90,
+    "quantile_conditioning": "conditional_on_stage_gate_pass",
+    "contingency_funding_source": "equity",
+    "standby_facility_commitment_fee": 0.012,
+    "standby_facility_drawn_rate": 0.16,
+    "standby_availability_years": 2,
+    "standby_overrun_basis": "annual_positive_overrun",
+    "standby_repayment_years": 7
+  }
+}
