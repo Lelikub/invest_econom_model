@@ -1,0 +1,62 @@
+[
+  {
+    "id": "DEV-01",
+    "kind": "real",
+    "source": "Первая версия src/calculators/cashflows.py",
+    "command": "python -m unittest discover -s tests -p test_finance.py -v",
+    "test": "test_irr_with_zero_first_period",
+    "expected": "10 % для [0, -100, 110]",
+    "observed": "FAIL: None, TypeError при сравнении с 0.1",
+    "effect": "Ставка 10 % выпадала из отчета как N/A",
+    "fix": "Снять множитель y^k для ведущих нулевых потоков перед поиском положительного корня",
+    "retest": "PASS в test_irr_with_zero_first_period"
+  },
+  {
+    "id": "DEV-02",
+    "kind": "real",
+    "source": "Первая версия src/calculators/reserves.py",
+    "command": "python -m unittest discover -s tests -p test_reserves.py -v",
+    "test": "test_sizing_conditions_on_every_gate_and_keeps_mc_capex_unchanged",
+    "expected": "Годовой базис из входа дает три результата сравнения",
+    "observed": "FAIL: KeyError для annual_positive_overrun",
+    "effect": "Результаты 3 из 3 инструментов отсутствовали",
+    "fix": "Сопоставить конфигурационные имена с рассчитанными рядами активного CAPEX",
+    "retest": "PASS в test_sizing_conditions_on_every_gate_and_keeps_mc_capex_unchanged"
+  },
+  {
+    "id": "DEV-03",
+    "kind": "real",
+    "source": "Первая сквозная сборка таблицы budget.csv",
+    "command": "python -m unittest discover -s tests -p test_tables.py -v",
+    "test": "test_budget_csv_preserves_annual_and_total_columns",
+    "expected": "t=0: НИОКР 320; t=1: 0; итог 320 млн руб.",
+    "observed": "FAIL: повтор ключа non_indexed, TypeError до записи CSV",
+    "effect": "0 из 10 годовых записей сметы были доступны",
+    "fix": "Выделить годовое значение non_indexed_year и сохранить общий non_indexed",
+    "retest": "PASS в test_budget_csv_preserves_annual_and_total_columns"
+  },
+  {
+    "id": "DEV-04",
+    "kind": "real",
+    "source": "Граничный сценарий с нулевой вероятностью первых ворот P1",
+    "command": "python -m unittest discover -s tests -p test_boundaries.py -v",
+    "test": "test_no_passes_preserve_unconditional_results",
+    "expected": "N=0, условный NPV и условный резерв имеют статус недоступности",
+    "observed": "FAIL: NaN вместо N/A, отдельный отказ при попытке найти условный резерв",
+    "effect": "3 условные оценки NPV были недоступны и срывали экспорт общих результатов",
+    "fix": "Сохранить безусловные результаты и указать пустую условную выборку явно",
+    "retest": "PASS в test_no_passes_preserve_unconditional_results"
+  },
+  {
+    "id": "DEV-05",
+    "kind": "real",
+    "source": "Граничный сценарий с нулевой долей базового долга",
+    "command": "python -m unittest discover -s tests -p test_boundaries.py -v",
+    "test": "test_cash_analysis_survives_no_base_debt",
+    "expected": "N=0 для DSCR, расчет кассового разрыва сохраняется",
+    "observed": "FAIL: IndexError при вычислении P10 из пустой выборки DSCR",
+    "effect": "Ковенантный расчет прерывался до выгрузки 100 кассовых траекторий теста",
+    "fix": "Вернуть NOT_APPLICABLE для DSCR и сохранить независимые денежные оценки",
+    "retest": "PASS в test_cash_analysis_survives_no_base_debt"
+  }
+]

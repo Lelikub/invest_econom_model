@@ -1,0 +1,256 @@
+{
+  "scenario_axis": "scenario_id (0 … N−1)",
+  "project_axis": [
+    "P1",
+    "P2",
+    "P3",
+    "P4"
+  ],
+  "driver_axis": [
+    "F1_Alloy_Metals",
+    "F2_Petrochem_Monomer",
+    "F3_EPC_Services",
+    "F4_Industrial_Demand",
+    "F5_Energy_Tariff"
+  ],
+  "year_axis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "gates_axis": "project, stage; True for non-applicable gates",
+  "currency": "RUB_MLN",
+  "seed": 42,
+  "statistical_unit": "one scenario, one factor vector across projects and years",
+  "shapes": {
+    "scenario_id": [
+      20000
+    ],
+    "factors": [
+      20000,
+      5
+    ],
+    "pert_months": [
+      20000,
+      4
+    ],
+    "gates": [
+      20000,
+      4,
+      2
+    ],
+    "operating": [
+      20000,
+      4
+    ],
+    "mask_all_gates": [
+      20000
+    ],
+    "portfolio_npv": [
+      20000
+    ],
+    "consolidated_fcf": [
+      20000,
+      10
+    ],
+    "consolidated_tax": [
+      20000,
+      10
+    ],
+    "project_active_base": [
+      20000,
+      4,
+      10
+    ],
+    "project_capex": [
+      20000,
+      4,
+      10
+    ],
+    "project_volume": [
+      20000,
+      4,
+      10
+    ],
+    "project_utilization": [
+      20000,
+      4,
+      10
+    ],
+    "project_price": [
+      20000,
+      4,
+      10
+    ],
+    "project_revenue": [
+      20000,
+      4,
+      10
+    ],
+    "project_variable": [
+      20000,
+      4,
+      10
+    ],
+    "project_fixed": [
+      20000,
+      4,
+      10
+    ],
+    "project_penalty": [
+      20000,
+      4,
+      10
+    ],
+    "project_ebitda": [
+      20000,
+      4,
+      10
+    ],
+    "project_depreciation": [
+      20000,
+      4,
+      10
+    ],
+    "project_ebit": [
+      20000,
+      4,
+      10
+    ],
+    "project_tax": [
+      20000,
+      4,
+      10
+    ],
+    "project_fcf": [
+      20000,
+      4,
+      10
+    ],
+    "project_npv": [
+      20000,
+      4
+    ],
+    "opening_debt": [
+      20000,
+      10
+    ],
+    "draw": [
+      20000,
+      10
+    ],
+    "interest": [
+      20000,
+      10
+    ],
+    "principal": [
+      20000,
+      10
+    ],
+    "closing_debt": [
+      20000,
+      10
+    ],
+    "equity": [
+      20000,
+      10
+    ],
+    "operating_tax": [
+      20000,
+      10
+    ],
+    "cfads": [
+      20000,
+      10
+    ],
+    "service": [
+      20000,
+      10
+    ],
+    "dscr": [
+      20000,
+      10
+    ],
+    "cash": [
+      20000,
+      10
+    ],
+    "dividends": [
+      20000,
+      10
+    ],
+    "fcfe": [
+      20000,
+      10
+    ],
+    "facility_draw": [
+      20000,
+      10
+    ],
+    "fee": [
+      20000,
+      10
+    ],
+    "facility_interest": [
+      20000,
+      10
+    ],
+    "facility_principal": [
+      20000,
+      10
+    ],
+    "equity_npv": [
+      20000
+    ],
+    "minimum_dscr": [
+      20000
+    ],
+    "minimum_year": [
+      20000
+    ],
+    "lockup": [
+      20000
+    ],
+    "default": [
+      20000
+    ],
+    "cash_gap": [
+      20000
+    ],
+    "correlation_expert": [
+      5,
+      5
+    ],
+    "correlation_target": [
+      5,
+      5
+    ],
+    "correlation_shifted": [
+      5,
+      5
+    ],
+    "correlation_latent_pairwise": [
+      5,
+      5
+    ],
+    "correlation_latent": [
+      5,
+      5
+    ],
+    "correlation_expected": [
+      5,
+      5
+    ],
+    "correlation_empirical": [
+      5,
+      5
+    ]
+  }
+}

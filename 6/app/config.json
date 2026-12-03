@@ -1,0 +1,21 @@
+{
+  "weights_tolerance": 1e-9,
+  "quantile_tolerance": 0.005,
+  "reconciliation_tolerance": 1e-6,
+  "pd_floor": 0.0001,
+  "higham_tolerance": 1e-12,
+  "higham_iterations": 300,
+  "quadrature_nodes": 32,
+  "pert_lambda": 4,
+  "months_per_year": 12,
+  "tail_probability": 0.05,
+  "confidence": 0.95,
+  "bootstrap_samples": 300,
+  "portfolio_starts": 16,
+  "cloud_size": 500,
+  "stress_starts": 20,
+  "stress_de_iterations": 90,
+  "stress_tolerance": 1e-8,
+  "high_correlation": 0.99,
+  "office_timeout_seconds": 55
+}

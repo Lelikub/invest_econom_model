@@ -1,0 +1,13 @@
+Traceback (most recent call last):
+  File "C:\work\invest_econom_model\6\app\src\controller.py", line 110, in run
+    cache, key = self.prepare(harness, use_excel, inputs, versions, rerun)
+                 ~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\invest_econom_model\6\app\src\controller.py", line 90, in prepare
+    summary = calculate(self.repository, temp, harness, use_excel)
+  File "C:\work\invest_econom_model\6\app\src\services\calculation.py", line 30, in calculate
+    budgets, calibration, passport = export_input_tables(output, data, v, validation)
+                                     ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\work\invest_econom_model\6\app\src\reporting\tables.py", line 36, in export_input_tables
+    write_csv(folder / "budget.csv", [dict(**row, **basic) for row in annual])
+                                      ~~~~^^^^^^^^^^^^^^^^
+TypeError: dict() got multiple values for keyword argument 'non_indexed'

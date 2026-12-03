@@ -1,0 +1,70 @@
+{
+  "cholesky": "LinAlgError: Matrix is not positive definite",
+  "eigenvalues": [
+    -0.3099133464346454,
+    0.4657855782779343,
+    0.6884791061291355,
+    1.3538470758158763,
+    2.8018015862117
+  ],
+  "eigenvector": {
+    "F1_Alloy_Metals": -0.433470683632659,
+    "F2_Petrochem_Monomer": 0.5904663037792164,
+    "F3_EPC_Services": 0.571692624196575,
+    "F4_Industrial_Demand": -0.14863621856884313,
+    "F5_Energy_Tariff": -0.33841916095448005
+  },
+  "corridors": [
+    {
+      "left": "F2_Petrochem_Monomer",
+      "right": "F3_EPC_Services",
+      "lower": -0.08770157545376633,
+      "upper": 0.9977015754537663,
+      "full_lower": 0.14386020747394074,
+      "full_upper": 0.9915527977984671
+    }
+  ],
+  "diagnostics": [
+    {
+      "matrix": "expert",
+      "eigen_min": -0.3099133464346454,
+      "fro_from_expert": 0.0
+    },
+    {
+      "matrix": "target",
+      "eigen_min": 0.00010000000000079013,
+      "fro_from_expert": 0.365341525923721
+    },
+    {
+      "matrix": "shifted",
+      "eigen_min": 9.99999999999972e-05,
+      "fro_from_expert": 0.5535176670999055
+    },
+    {
+      "matrix": "latent_pairwise",
+      "eigen_min": -0.01619515546321609,
+      "fro_from_expert": 0.3466481472558525
+    },
+    {
+      "matrix": "latent",
+      "eigen_min": 0.00010000000000038968,
+      "fro_from_expert": 0.36585184407698373
+    },
+    {
+      "matrix": "expected",
+      "eigen_min": 0.01616156844722081,
+      "fro_from_expert": 0.384308987946629
+    },
+    {
+      "matrix": "empirical",
+      "eigen_min": 0.016381799899453167,
+      "fro_from_expert": 0.3850778048990691
+    }
+  ],
+  "higham_iterations": 23,
+  "higham_delta": 4.884716266953893e-13,
+  "latent_iterations": 20,
+  "latent_delta": 5.482219894896915e-13,
+  "max_systematic_pearson": 0.007477658291439482,
+  "max_sampling_pearson": 0.007714065299523121
+}

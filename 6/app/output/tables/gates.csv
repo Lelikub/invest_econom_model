@@ -1,0 +1,5 @@
+﻿project,gate,eligible,expected_probability,observed_probability
+P1,1,20000,0.75,0.75365
+P1,2,15073,0.85,0.8466794931334174
+P4,1,20000,0.68,0.68445
+P4,2,13689,0.8,0.7979399517861057
